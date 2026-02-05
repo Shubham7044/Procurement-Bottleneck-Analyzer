@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env
+
+# Database
+*.db
+
+# OS / IDE
+.DS_Store
+.vscode/
+
+# Data (optional: keep processed, ignore raw if large)
+data/raw/
